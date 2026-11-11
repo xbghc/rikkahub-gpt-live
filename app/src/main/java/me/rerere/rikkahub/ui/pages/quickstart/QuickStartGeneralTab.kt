@@ -179,7 +179,7 @@ internal fun QuickStartGeneralTab(vm: QuickStartVM) {
             ) {
                 CurrentServiceRow(
                     current = currentTTSName(settings),
-                    onClick = { navController.navigate(Screen.SettingSpeech) },
+                    onClick = { navController.navigate(Screen.SettingSpeech()) },
                 )
             }
         }
