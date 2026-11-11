@@ -8,6 +8,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
+import me.rerere.ai.provider.Model
 import me.rerere.ai.provider.ProviderSetting
 import me.rerere.ai.provider.QuotaQuery
 import me.rerere.rikkahub.R
@@ -150,6 +151,13 @@ val DEFAULT_PROVIDERS = listOf(
         id = Uuid.parse("386e0f29-8228-4512-affe-8fd8add82d88"),
         name = "Vercel AI Gateway",
         baseUrl = "https://ai-gateway.vercel.sh/v1",
+        models = listOf(
+            Model(
+                id = Uuid.parse("0a09028f-75a8-42c4-8190-1ae2fe563f7b"),
+                modelId = "openai/gpt-live-1",
+                displayName = "GPT Live 1 · 实时语音",
+            )
+        ),
         apiKey = "",
         enabled = true,
         builtIn = true,
